@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"C:\\\\Users\\\\wirelex\\\\Desktop\\\\car\" /a)",
+      "Bash(npm create:*)",
+      "Bash(npx create-vite@latest cartemp --template react)",
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(timeout 10 npm run dev:*)",
+      "Bash(npx vite build:*)",
+      "Bash(ipconfig:*)",
+      "Bash(findstr:*)",
+      "Bash(dir /s \"C:\\\\Users\\\\wirelex\\\\Desktop\\\\car\\\\src\")",
+      "Bash(npm run dev:*)",
+      "Bash(npx vite --host)",
+      "Bash(netstat:*)",
+      "Bash(taskkill:*)",
+      "Bash(dir:*)",
+      "WebFetch(domain:www.aiscore.com)",
+      "Bash(npx eslint:*)",
+      "Bash(curl:*)",
+      "Bash(powershell -Command \"Get-ChildItem -Path ''C:\\\\Users\\\\wirelex\\\\Desktop\\\\car'' -Recurse | Select-Object FullName | head -100\")",
+      "Bash(powershell -Command:*)",
+      "Bash(timeout /t 5 npm run dev:*)",
+      "Bash(timeout:*)",
+      "Bash(npx vite:*)",
+      "WebFetch(domain:www.blackhatworld.com)",
+      "Bash(powershell -command:*)",
+      "Bash(powershell:*)",
+      "Bash(cmd /c \"npm run build\")",
+      "Bash(gh auth:*)"
+    ]
+  }
+}
